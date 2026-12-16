@@ -9,23 +9,23 @@
     "packages-dev": [
         {
             "name": "a8csp/configs",
-            "version": "v1.2.0",
+            "version": "v1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/a8cteam51/a8csp-configs.git",
-                "reference": "231be2507946169eeb18080c04a597be4e3fac7c"
+                "reference": "f9edda6d0a5f30330c802b531f0b74bad9d85257"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/a8cteam51/a8csp-configs/zipball/231be2507946169eeb18080c04a597be4e3fac7c",
-                "reference": "231be2507946169eeb18080c04a597be4e3fac7c",
+                "url": "https://api.github.com/repos/a8cteam51/a8csp-configs/zipball/f9edda6d0a5f30330c802b531f0b74bad9d85257",
+                "reference": "f9edda6d0a5f30330c802b531f0b74bad9d85257",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "johnbillion/wp-compat": "^2 || ^3",
+                "johnbillion/wp-compat": "^3.1",
                 "php": ">=8.5",
-                "php-stubs/wordpress-stubs": "^7",
+                "php-stubs/wordpress-stubs": "^7.2",
                 "phpcompatibility/phpcompatibility-wp": "^2 || ^3",
                 "phpstan/extension-installer": "^1",
                 "phpstan/phpstan": "^2",
@@ -74,10 +74,10 @@
             ],
             "description": "The canonical collection of shared configuration files and reusable CI workflows for A8C Special Projects repositories.",
             "support": {
-                "source": "https://github.com/a8cteam51/a8csp-configs/tree/v1.2.0",
+                "source": "https://github.com/a8cteam51/a8csp-configs/tree/v1.3.0",
                 "issues": "https://github.com/a8cteam51/a8csp-configs/issues"
             },
-            "time": "2026-11-25T16:59:32+00:00"
+            "time": "2026-12-16T11:53:57+00:00"
         },
         {
             "name": "automattic/jetpack-changelogger",
@@ -7989,7 +7989,7 @@
         "phpcompatibility/phpcompatibility-wp": 15,
         "roave/security-advisories": 20
     },
-    "prefer-stable": true,
+    "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
         "php": ">=8.5",
