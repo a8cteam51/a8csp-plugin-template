@@ -40,7 +40,7 @@
 
     "infection/infection": "^0.35",
     "phpunit/phpunit": "^13",
-    "wp-cli/i18n-command": "^2",
+    "wp-cli/i18n-command": "^3",
 
     "wp-plugin/woocommerce": "11.3.*",
     "roave/security-advisories": "dev-latest"

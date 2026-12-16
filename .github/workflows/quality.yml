@@ -15,21 +15,21 @@ permissions:
 jobs:
   php-lint:
     name: PHP Lint
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-lint.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-lint.yml@31248757c728f3f1e010545b2e86507bf98b0900 # v1.3.1
     with:
       scripts: '["lint:php:phpcs", "lint:php:phpcs:tests", "lint:php:phpstan", "changelog:validate"]'
 
   lint-scripts-styles:
     name: JS + CSS Lint
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-scripts-styles-lint.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-scripts-styles-lint.yml@31248757c728f3f1e010545b2e86507bf98b0900 # v1.3.1
 
   block-json:
     name: block.json schema
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-block-json-check.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-block-json-check.yml@31248757c728f3f1e010545b2e86507bf98b0900 # v1.3.1
 
   php-syntax:
     name: PHP Syntax
-    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-syntax-check.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
+    uses: a8cteam51/a8csp-configs/.github/workflows/reusable-php-syntax-check.yml@31248757c728f3f1e010545b2e86507bf98b0900 # v1.3.1
 
   # One job, not a matrix: GitHub bills every job by the minute, rounded up, and each version's
   # check takes seconds. Each setup-php step switches the job's PHP to the next version, and every
@@ -75,7 +75,7 @@ jobs:
           function add_action( $hook ) { $GLOBALS['notice_staged'] = $GLOBALS['notice_staged'] || 'all_admin_notices' === $hook; }
           function load_plugin_textdomain() {}
           function did_action() { return 0; }
-          function get_plugin_data() { return array( 'RequiresPHP' => '8.5', 'RequiresWP' => '7.1' ); }
+          function get_plugin_data() { return array( 'RequiresPHP' => '8.5', 'RequiresWP' => '7.2' ); }
           function is_php_version_compatible( $required ) { return version_compare( PHP_VERSION, $required, '>=' ); }
           function is_wp_version_compatible() { return true; }
           function is_wp_error( $thing ) { return $thing instanceof WP_Error; }
