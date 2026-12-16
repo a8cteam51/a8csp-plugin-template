@@ -20,8 +20,8 @@
  * Update URI:              https://github.com/a8cteam51/a8csp-plugin-template
  * Description:             A template for A8C Special Projects plugins.
  * Version:                 1.0.0
- * Requires at least:       7.1
- * Tested up to:            7.1
+ * Requires at least:       7.2
+ * Tested up to:            7.2
  * Requires PHP:            8.5
  * Author:                  A8C Special Projects
  * Author URI:              https://specialprojects.automattic.com

@@ -39,8 +39,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: 'WP floor (7.1)'
-            wp-version: '7.1'
+          - name: 'WP floor (7.2)'
+            wp-version: '7.2'
           # wp-env defaults to latest stable.
           - name: 'WP latest'
     uses: a8cteam51/a8csp-configs/.github/workflows/reusable-phpunit.yml@231be2507946169eeb18080c04a597be4e3fac7c # v1.2.0
