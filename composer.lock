@@ -9,16 +9,16 @@
     "packages-dev": [
         {
             "name": "a8csp/configs",
-            "version": "v1.3.0",
+            "version": "v1.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/a8cteam51/a8csp-configs.git",
-                "reference": "f9edda6d0a5f30330c802b531f0b74bad9d85257"
+                "reference": "31248757c728f3f1e010545b2e86507bf98b0900"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/a8cteam51/a8csp-configs/zipball/f9edda6d0a5f30330c802b531f0b74bad9d85257",
-                "reference": "f9edda6d0a5f30330c802b531f0b74bad9d85257",
+                "url": "https://api.github.com/repos/a8cteam51/a8csp-configs/zipball/31248757c728f3f1e010545b2e86507bf98b0900",
+                "reference": "31248757c728f3f1e010545b2e86507bf98b0900",
                 "shasum": ""
             },
             "require": {
@@ -74,10 +74,10 @@
             ],
             "description": "The canonical collection of shared configuration files and reusable CI workflows for A8C Special Projects repositories.",
             "support": {
-                "source": "https://github.com/a8cteam51/a8csp-configs/tree/v1.3.0",
+                "source": "https://github.com/a8cteam51/a8csp-configs/tree/v1.3.1",
                 "issues": "https://github.com/a8cteam51/a8csp-configs/issues"
             },
-            "time": "2026-12-16T11:53:57+00:00"
+            "time": "2026-12-16T12:23:20+00:00"
         },
         {
             "name": "automattic/jetpack-changelogger",
